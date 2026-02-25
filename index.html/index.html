@@ -1,0 +1,397 @@
+<!doctype html><html lang="en" class="scroll-smooth"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arkitekt | Visionary Architecture &#x26; Design Portfolio</title>
+    <meta name="description" content="Experience the award-winning portfolio of Arkitekt. We blend sustainable design with cutting-edge spatial dynamics to create timeless structures.">
+    <link rel="canonical" href="https://arkitekt.example.com">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://arkitekt.example.com">
+    <meta property="og:title" content="Arkitekt | Visionary Architecture &#x26; Design Portfolio">
+    <meta property="og:description" content="Experience the award-winning portfolio of Arkitekt. We blend sustainable design with cutting-edge spatial dynamics.">
+    <meta property="og:image" content="https://arkitekt.example.com/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://arkitekt.example.com">
+    <meta property="twitter:title" content="Arkitekt | Visionary Architecture &#x26; Design Portfolio">
+    <meta property="twitter:description" content="Experience the award-winning portfolio of Arkitekt. We blend sustainable design with cutting-edge spatial dynamics.">
+    <meta property="twitter:image" content="https://arkitekt.example.com/twitter-image.jpg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&#x26;family=Syne:wght@400;500;600;700;800&#x26;display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Space Grotesk', 'sans-serif'],
+                        display: ['Syne', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#0a0a0a',
+                            gray: '#1f1f1f',
+                            accent: '#d4d4d4'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        /* Custom scrollbar for that premium feel */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0a0a0a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #333;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+    </style>
+</head>
+<body class="bg-brand-dark text-gray-200 font-sans antialiased selection:bg-white selection:text-black">
+
+    <!-- Header -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-brand-dark/80 backdrop-blur-lg border-b border-white/10 transition-all duration-300">
+        <div class="container mx-auto px-6 h-20 flex items-center justify-between">
+            <!-- Logo -->
+            <a href="#" class="text-2xl font-display font-bold tracking-tighter text-white hover:opacity-80 transition-opacity">
+                ARKITEKT
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex items-center gap-8">
+                <a href="#projects" class="text-sm font-medium text-gray-400 hover:text-white transition-colors">Projects</a>
+                <a href="#studio" class="text-sm font-medium text-gray-400 hover:text-white transition-colors">Studio</a>
+                <a href="#services" class="text-sm font-medium text-gray-400 hover:text-white transition-colors">Expertise</a>
+                <a href="#awards" class="text-sm font-medium text-gray-400 hover:text-white transition-colors">Awards</a>
+            </nav>
+
+            <!-- CTA & Mobile Menu Trigger -->
+            <div class="flex items-center gap-4">
+                <a href="#contact" class="hidden md:inline-flex items-center justify-center px-6 py-2 text-sm font-medium text-brand-dark bg-white rounded-full hover:bg-gray-200 transition-colors">
+                    Start Project
+                </a>
+                <button class="md:hidden text-white p-2">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="pt-20"><section id="hero" class="relative w-full h-screen min-h-[600px] flex items-center justify-center bg-neutral-900 text-white overflow-hidden">
+  <!-- Background Image -->
+  <div class="absolute inset-0 z-0">
+    <img data-ai="generate" data-slot="hero-architectural-masterpiece" data-prompt="Cinematic wide shot of a futuristic concrete and glass architectural masterpiece at dusk, soft lighting, award-winning photography style, minimal and moody" data-ar="16:9" src="https://cdn.ailandingpage.ai/landingpage_io/user-generate/7e76547b-de9f-46f5-a9f9-1ac000a89b52/7e76547b-de9f-46f5-a9f9-1ac000a89b52/hero/hero-architectural-masterpiece-be7b35bced994fb9b481d9a2ed064dd2.png" alt="Arkitekt Hero Visual" width="1920" height="1080" class="w-full h-full object-cover opacity-50" loading="eager" decoding="async" fetchpriority="high">
+  </div>
+  
+  <!-- Content -->
+  <div class="relative z-10 container mx-auto px-6 flex flex-col items-center text-center">
+    <h1 class="text-6xl md:text-8xl lg:text-9xl font-light tracking-tighter mb-6 leading-none">
+      ARKITEKT
+    </h1>
+    <p class="text-lg md:text-2xl font-light text-neutral-300 mb-12 max-w-2xl tracking-wide">
+      Sculpting silence. Defining space. Award-winning design for the modern era.
+    </p>
+    <a href="#featured_projects" class="group inline-flex items-center gap-3 px-8 py-4 border border-white/30 hover:border-white hover:bg-white hover:text-black transition-all duration-500 ease-out uppercase tracking-widest text-xs">
+      <span>View Projects</span>
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="group-hover:translate-y-1 transition-transform duration-300"><path d="M12 5v14"></path><path d="m19 12-7 7-7-7"></path></svg>
+    </a>
+  </div>
+  
+  <!-- Scroll Indicator -->
+  <div class="absolute bottom-10 left-1/2 -translate-x-1/2 hidden md:flex flex-col items-center gap-2 opacity-70">
+    <span class="text-[10px] uppercase tracking-[0.2em]">Scroll</span>
+    <div class="w-[1px] h-12 bg-gradient-to-b from-white to-transparent"></div>
+  </div>
+</section><section id="featured_projects" class="py-24 bg-white text-neutral-900">
+  <div class="container mx-auto px-6">
+    <div class="flex flex-col md:flex-row justify-between items-end mb-20">
+      <div class="max-w-xl">
+        <h2 class="text-4xl md:text-5xl font-light tracking-tight mb-4">Selected Works</h2>
+        <p class="text-neutral-500 font-light">A curation of spaces that challenge convention and embrace nature.</p>
+      </div>
+      <a href="#" class="hidden md:inline-block text-xs uppercase tracking-widest border-b border-neutral-900 pb-1 hover:text-neutral-600 transition-colors mt-6 md:mt-0">Full Archive</a>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-16">
+      <!-- Project 1 -->
+      <article class="group cursor-pointer flex flex-col">
+        <div class="overflow-hidden mb-6 aspect-[4/3]">
+          <img data-ai="generate" data-slot="project-residence-exterior" data-prompt="Modern minimalist residence exterior, concrete and wood, surrounded by nature, golden hour, architectural photography" data-ar="4:3" src="https://cdn.ailandingpage.ai/landingpage_io/user-generate/7e76547b-de9f-46f5-a9f9-1ac000a89b52/7e76547b-de9f-46f5-a9f9-1ac000a89b52/featured_projects/project-residence-exterior-6a6400be5d4c4e8e935aafb660f6d31a.png" alt="The Nordic Residence" width="800" height="600" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" loading="lazy" decoding="async">
+        </div>
+        <div class="flex justify-between items-baseline border-t border-neutral-200 pt-4">
+          <h3 class="text-xl font-medium tracking-tight">Nordic Residence</h3>
+          <span class="text-xs text-neutral-400 uppercase tracking-wider">Oslo, NO</span>
+        </div>
+      </article>
+
+      <!-- Project 2 (Offset for masonry feel) -->
+      <article class="group cursor-pointer flex flex-col md:translate-y-12">
+        <div class="overflow-hidden mb-6 aspect-[3/2]">
+          <img data-ai="generate" data-slot="project-museum-interior" data-prompt="Interior of a modern art museum, high ceilings, natural light, minimalist design, gallery space" data-ar="3:2" src="https://cdn.ailandingpage.ai/landingpage_io/user-generate/7e76547b-de9f-46f5-a9f9-1ac000a89b52/7e76547b-de9f-46f5-a9f9-1ac000a89b52/featured_projects/project-museum-interior-a75788c2732c42d495619238b00a2868.png" alt="Void Museum" width="800" height="600" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" loading="lazy" decoding="async">
+        </div>
+        <div class="flex justify-between items-baseline border-t border-neutral-200 pt-4">
+          <h3 class="text-xl font-medium tracking-tight">Void Museum</h3>
+          <span class="text-xs text-neutral-400 uppercase tracking-wider">Berlin, DE</span>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="group cursor-pointer flex flex-col">
+        <div class="overflow-hidden mb-6 aspect-[4/3]">
+          <img data-ai="generate" data-slot="project-urban-concept" data-prompt="Futuristic urban park concept, green architecture, skyscrapers in background, aerial view, sustainable city" data-ar="4:3" src="https://cdn.ailandingpage.ai/landingpage_io/user-generate/7e76547b-de9f-46f5-a9f9-1ac000a89b52/7e76547b-de9f-46f5-a9f9-1ac000a89b52/featured_projects/project-urban-concept-8b343846149e41b39b7e349dd4319c7f.png" alt="Skyline Park" width="800" height="600" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" loading="lazy" decoding="async">
+        </div>
+        <div class="flex justify-between items-baseline border-t border-neutral-200 pt-4">
+          <h3 class="text-xl font-medium tracking-tight">Skyline Park</h3>
+          <span class="text-xs text-neutral-400 uppercase tracking-wider">Tokyo, JP</span>
+        </div>
+      </article>
+    </div>
+
+    <div class="mt-20 md:hidden text-center">
+       <a href="#" class="inline-block text-xs uppercase tracking-widest border-b border-neutral-900 pb-1">View All Projects</a>
+    </div>
+  </div>
+</section><section id="philosophy" class="py-24 bg-neutral-50 text-neutral-900">
+  <div class="container mx-auto px-6">
+    <div class="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
+      <!-- Image Side -->
+      <div class="w-full lg:w-1/2 relative">
+        <div class="absolute -top-4 -left-4 w-24 h-24 border-t-2 border-l-2 border-neutral-200 hidden lg:block"></div>
+        <img data-ai="generate" data-slot="studio-philosophy-detail" data-prompt="Close up detail of architectural materials, raw concrete texture meeting warm wood, soft lighting, macro photography, minimalist" data-ar="1:1" src="https://cdn.ailandingpage.ai/landingpage_io/user-generate/7e76547b-de9f-46f5-a9f9-1ac000a89b52/7e76547b-de9f-46f5-a9f9-1ac000a89b52/philosophy/studio-philosophy-detail-8fa77facc0c44a878662d62ade863713.png" alt="Material Detail" width="800" height="800" class="w-full h-auto shadow-xl grayscale hover:grayscale-0 transition-all duration-700 ease-in-out" loading="lazy" decoding="async">
+        <div class="absolute -bottom-4 -right-4 w-24 h-24 border-b-2 border-r-2 border-neutral-200 hidden lg:block"></div>
+      </div>
+
+      <!-- Content Side -->
+      <div class="w-full lg:w-1/2">
+        <span class="block text-xs font-bold uppercase tracking-widest text-neutral-400 mb-4">Our Philosophy</span>
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-light mb-8 leading-tight">
+          Architecture is not just about building.<br><span class="text-neutral-400">It is about shaping the void.</span>
+        </h2>
+        <p class="text-neutral-600 mb-6 leading-relaxed text-lg font-light">
+          At Arkitekt, we believe that every line drawn must serve a purpose. Our philosophy is rooted in the balance between nature and structure, silence and noise. We strive to create spaces that breathe, utilizing sustainable materials and innovative engineering.
+        </p>
+        <p class="text-neutral-600 mb-10 leading-relaxed font-light">
+          From the initial sketch to the final stone, our process is a dialogue between the environment and the human experience. We don't just design buildings; we curate atmospheres that stand the test of time.
+        </p>
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <div class="flex items-start gap-3">
+            <div class="w-1.5 h-1.5 bg-neutral-900 rounded-full mt-2"></div>
+            <div>
+              <h4 class="text-sm font-bold uppercase tracking-wider mb-1">Sustainable</h4>
+              <p class="text-sm text-neutral-500">Eco-conscious materials and energy-efficient design.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="w-1.5 h-1.5 bg-neutral-900 rounded-full mt-2"></div>
+            <div>
+              <h4 class="text-sm font-bold uppercase tracking-wider mb-1">Timeless</h4>
+              <p class="text-sm text-neutral-500">Aesthetics that transcend trends and decades.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section><section id="services" class="py-24 bg-neutral-50 text-neutral-900">
+  <div class="container mx-auto px-6">
+    <div class="max-w-3xl mb-20">
+      <h2 class="text-4xl md:text-5xl font-light tracking-tight mb-6">Core Competencies</h2>
+      <p class="text-xl text-neutral-500 font-light leading-relaxed">We approach every project as a unique dialogue between space, material, and human experience. Our multidisciplinary studio bridges the gap between conceptual art and functional living.</p>
+    </div>
+    
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-x-12 gap-y-16">
+      <!-- Service 1 -->
+      <div class="group">
+        <div class="w-12 h-12 mb-8 text-neutral-900">
+          <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-armchair"><path d="M19 9V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v3"></path><path d="M3 16a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v2H7v-2a2 2 0 0 0-4 0Z"></path><path d="M5 18v2"></path><path d="M19 18v2"></path></svg>
+        </div>
+        <h3 class="text-2xl font-normal mb-4 group-hover:text-neutral-600 transition-colors">Interior Design</h3>
+        <p class="text-neutral-500 font-light leading-relaxed">Curating atmospheres that reflect personality and purpose. We focus on tactile materials, lighting dynamics, and spatial flow to create interiors that feel both grounded and ethereal.</p>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="group">
+        <div class="w-12 h-12 mb-8 text-neutral-900">
+          <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map"><path d="M3 7V5c0-1.1.9-2 2-2h2"></path><path d="M17 3h2c1.1 0 2 .9 2 2v2"></path><path d="M21 17v2c0 1.1-.9 2-2 2h-2"></path><path d="M7 21H5c-1.1 0-2-.9-2-2v-2"></path><rect width="10" height="8" x="7" y="8" rx="1"></rect></svg>
+        </div>
+        <h3 class="text-2xl font-normal mb-4 group-hover:text-neutral-600 transition-colors">Urban Planning</h3>
+        <p class="text-neutral-500 font-light leading-relaxed">Designing sustainable communities and public spaces. We analyze the fabric of the city to introduce interventions that foster connection, sustainability, and civic pride.</p>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="group">
+        <div class="w-12 h-12 mb-8 text-neutral-900">
+          <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-home"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+        </div>
+        <h3 class="text-2xl font-normal mb-4 group-hover:text-neutral-600 transition-colors">Residential Architecture</h3>
+        <p class="text-neutral-500 font-light leading-relaxed">Crafting bespoke homes that stand as timeless sanctuaries. From modern minimalist villas to heritage restorations, we build for the way you live today and tomorrow.</p>
+      </div>
+    </div>
+  </div>
+</section><section id="awards" class="py-20 bg-white border-t border-neutral-100">
+  <div class="container mx-auto px-6">
+    <div class="flex flex-col md:flex-row items-center justify-between gap-8">
+      <div class="md:w-1/3">
+        <h2 class="text-sm font-semibold tracking-widest uppercase text-neutral-400 mb-2">Recognition</h2>
+        <p class="text-2xl font-light text-neutral-900">Award-winning excellence in design and innovation.</p>
+      </div>
+      
+      <div class="md:w-2/3 grid grid-cols-2 md:grid-cols-4 gap-8 items-center opacity-60">
+        <!-- Logo 1 -->
+        <div class="flex justify-center items-center h-16 grayscale hover:grayscale-0 transition duration-500">
+          <span class="text-xl font-serif font-bold text-neutral-800 tracking-tighter">ARCHITIZER</span>
+        </div>
+        <!-- Logo 2 -->
+        <div class="flex justify-center items-center h-16 grayscale hover:grayscale-0 transition duration-500">
+          <span class="text-xl font-sans font-black text-neutral-800 tracking-widest">DEZEEN</span>
+        </div>
+        <!-- Logo 3 -->
+        <div class="flex justify-center items-center h-16 grayscale hover:grayscale-0 transition duration-500">
+          <span class="text-2xl font-serif italic text-neutral-800">AIA</span>
+        </div>
+        <!-- Logo 4 -->
+        <div class="flex justify-center items-center h-16 grayscale hover:grayscale-0 transition duration-500">
+          <span class="text-xl font-mono font-bold text-neutral-800">RIBA</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section><section id="contact" class="py-32 bg-neutral-900 text-white">
+  <div class="container mx-auto px-6">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+      <div>
+        <h2 class="text-5xl md:text-7xl font-light tracking-tight mb-8">Let's build something<br>extraordinary.</h2>
+        <p class="text-xl text-neutral-400 font-light max-w-md mb-12">Whether you have a distinct vision or need guidance finding one, we are ready to listen. Start the conversation today.</p>
+        
+        <div class="space-y-6 text-neutral-300 font-light">
+          <a href="mailto:hello@arkitekt.studio" class="flex items-center gap-4 hover:text-white transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+            <span class="text-lg">hello@arkitekt.studio</span>
+          </a>
+          <a href="tel:+15550123456" class="flex items-center gap-4 hover:text-white transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <span class="text-lg">+1 (555) 012-3456</span>
+          </a>
+          <div class="flex items-center gap-4">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            <span class="text-lg">1200 Architecture Ave, Copenhagen</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-neutral-800 p-8 md:p-10 rounded-3xl border border-neutral-700 shadow-2xl">
+        <form class="space-y-6">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+              <label for="name" class="block text-sm font-medium text-neutral-400 mb-2">Name</label>
+              <input type="text" id="name" class="w-full bg-neutral-900 border border-neutral-700 rounded-xl px-4 py-3 text-white placeholder-neutral-600 focus:outline-none focus:border-white focus:ring-1 focus:ring-white transition" placeholder="John Doe">
+            </div>
+            <div>
+              <label for="email" class="block text-sm font-medium text-neutral-400 mb-2">Email</label>
+              <input type="email" id="email" class="w-full bg-neutral-900 border border-neutral-700 rounded-xl px-4 py-3 text-white placeholder-neutral-600 focus:outline-none focus:border-white focus:ring-1 focus:ring-white transition" placeholder="john@example.com">
+            </div>
+          </div>
+          <div>
+            <label for="interest" class="block text-sm font-medium text-neutral-400 mb-2">Project Type</label>
+            <select id="interest" class="w-full bg-neutral-900 border border-neutral-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-white focus:ring-1 focus:ring-white transition appearance-none">
+              <option>Residential Architecture</option>
+              <option>Interior Design</option>
+              <option>Urban Planning</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div>
+            <label for="message" class="block text-sm font-medium text-neutral-400 mb-2">Project Details</label>
+            <textarea id="message" rows="4" class="w-full bg-neutral-900 border border-neutral-700 rounded-xl px-4 py-3 text-white placeholder-neutral-600 focus:outline-none focus:border-white focus:ring-1 focus:ring-white transition" placeholder="Tell us about your vision, timeline, and requirements..."></textarea>
+          </div>
+          <button type="button" class="w-full bg-white text-neutral-900 font-medium text-lg py-4 rounded-xl hover:bg-neutral-200 transition duration-300 mt-4">
+            Send Inquiry
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section></main>
+
+    <!-- Footer -->
+    <footer class="bg-black border-t border-white/10 pt-20 pb-10">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+                <!-- Brand Column -->
+                <div class="col-span-1 md:col-span-1">
+                    <a href="#" class="text-3xl font-display font-bold tracking-tighter text-white block mb-6">
+                        ARKITEKT
+                    </a>
+                    <p class="text-gray-500 text-sm leading-relaxed">
+                        Redefining modern living through sustainable innovation and timeless aesthetic precision.
+                    </p>
+                </div>
+
+                <!-- Links Column 1 -->
+                <div>
+                    <h4 class="text-white font-medium mb-6">Sitemap</h4>
+                    <ul class="space-y-4">
+                        <li><a href="#projects" class="text-gray-500 hover:text-white text-sm transition-colors">Selected Works</a></li>
+                        <li><a href="#studio" class="text-gray-500 hover:text-white text-sm transition-colors">The Studio</a></li>
+                        <li><a href="#services" class="text-gray-500 hover:text-white text-sm transition-colors">Services</a></li>
+                        <li><a href="#journal" class="text-gray-500 hover:text-white text-sm transition-colors">Journal</a></li>
+                    </ul>
+                </div>
+
+                <!-- Links Column 2 -->
+                <div>
+                    <h4 class="text-white font-medium mb-6">Social</h4>
+                    <ul class="space-y-4">
+                        <li><a href="#" class="text-gray-500 hover:text-white text-sm transition-colors">Instagram</a></li>
+                        <li><a href="#" class="text-gray-500 hover:text-white text-sm transition-colors">LinkedIn</a></li>
+                        <li><a href="#" class="text-gray-500 hover:text-white text-sm transition-colors">Behance</a></li>
+                        <li><a href="#" class="text-gray-500 hover:text-white text-sm transition-colors">Twitter / X</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Column -->
+                <div>
+                    <h4 class="text-white font-medium mb-6">Contact</h4>
+                    <ul class="space-y-4">
+                        <li class="text-gray-500 text-sm">hello@arkitekt.com</li>
+                        <li class="text-gray-500 text-sm">+1 (555) 000-0000</li>
+                        <li class="text-gray-500 text-sm">123 Design Ave, Suite 400<br>New York, NY 10012</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-gray-600 text-xs">
+                    © 2023 Arkitekt Studio. All rights reserved.
+                </p>
+                <div class="flex gap-6">
+                    <a href="#" class="text-gray-600 hover:text-white text-xs transition-colors">Privacy Policy</a>
+                    <a href="#" class="text-gray-600 hover:text-white text-xs transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+</body></html>
